@@ -1,0 +1,29 @@
+{
+  "name": "task-50110-v3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test 'test/*.test.ts'",
+    "typecheck": "tsc --noEmit",
+    "bench:throughput": "node --expose-gc bench/throughput.ts 300",
+    "bench:concurrent": "node --expose-gc bench/concurrent.ts",
+    "bench:longrun": "node --expose-gc bench/longrun.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/myProject666999/task-50110-v3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/myProject666999/task-50110-v3/issues"
+  },
+  "homepage": "https://github.com/myProject666999/task-50110-v3#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
